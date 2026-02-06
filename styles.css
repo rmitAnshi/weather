@@ -3,6 +3,7 @@
   --card: #111a2e;
   --text: #e8eefc;
   --muted: #a8b3d6;
+  --accent: #ffd34d;
   --border: rgba(255,255,255,0.12);
   --shadow: 0 12px 30px rgba(0,0,0,0.35);
   --radius: 18px;
@@ -123,9 +124,16 @@ header {
 
 header h1 {
   margin: 0;
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 0.2px;
+  font-family: "Playfair Display", ui-serif, Georgia, serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  line-height: 1.1;
+  background: linear-gradient(90deg, #ffffff 0%, var(--accent) 55%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 10px 22px rgba(0,0,0,0.25);
 }
 
 header p {

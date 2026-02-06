@@ -7,6 +7,7 @@ const searchBtn = document.getElementById("searchBtn");
 const statusEl = document.getElementById("status");
 const card = document.getElementById("weatherCard");
 
+// Varibles for the weather card
 const placeNameEl = document.getElementById("placeName");
 const localTimeEl = document.getElementById("localTime");
 const iconEl = document.getElementById("weatherIcon");
@@ -34,8 +35,8 @@ function showCard(show) {
   card.style.display = show ? "block" : "none";
 }
 // Function to safely display the text
-function safeText(v, fallback = "—") {
-  return (v === null || v === undefined || v === "") ? fallback : String(v);
+function safeText(value, fallback = "—") {
+  return (value === null || value === undefined || value === "") ? fallback : String(value);
 }
 
 // Function to fetch the weather data from the API
@@ -85,8 +86,8 @@ function renderWeather(data) {
   humidityEl.textContent = `${safeText(current.humidity)}%`;
   windEl.textContent = `${safeText(current.wind_kph)} kph (${safeText(current.wind_dir)})`;
 // Function to set the air quality of the weather card
-  const pm25 = current?.air_quality?.pm2_5;
-  pm25El.textContent = pm25 !== undefined ? `${pm25.toFixed(1)} µg/m³` : "N/A";
+  const airQuality = current?.air_quality?.pm2_5;
+  pm25El.textContent = airQuality !== undefined ? `${airQuality.toFixed(1)} µg/m³` : "N/A";
 
   showCard(true);
 }
@@ -108,7 +109,7 @@ async function handleSearch() {
     const data = await fetchWeather(city);
     // Function to render the weather data
     renderWeather(data);
-    setStatus("Done.");
+    setStatus("Successfully!");
   } catch (err) {
     setStatus(err.message || "Something went wrong.", true);
   } finally {

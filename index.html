@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Weather App</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +22,7 @@
   <main class="app">
     <header>
       <h1>BumbleBee Weather App</h1>
-      <p>Type a city (e.g., London, Melbourne, Auckland) and hit Search.</p>
+      <p>Please type a city (e.g., London, Melbourne, Auckland) and hit Search.</p>
     </header>
 
     <section class="controls">
@@ -29,7 +33,9 @@
     <!-- Weather Results Section -->
 
     <section class="content">
-      <p id="status" class="status">Waiting.</p>
+      
+      <p id="status" class="status">Waiting...</p>
+
 
       <div id="weatherCard" class="card">
         <div class="top">
@@ -59,7 +65,7 @@
             <div id="wind" class="value">—</div>
           </div>
           <div class="pill">
-            <div class="label">Air Quality (PM2.5)</div>
+            <div class="label">Air Quality</div>
             <div id="pm25" class="value">—</div>
           </div>
         </div>
