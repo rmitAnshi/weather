@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="launchScreen" class="launch-screen">
+    <div class="launch-content">
+      <h1 class="launch-title">BumbleBee</h1>
+      <h2>Anshika Bhola</h2>
+      <div class="launch-bee">🐝</div>
+    </div>
+  </div>
+
+  <main class="app">
+    <header>
+      <h1>BumbleBee Weather App</h1>
+      <p>Type a city (e.g., London, Melbourne, Auckland) and hit Search.</p>
+    </header>
+
+    <section class="controls">
+      <input id="cityInput" type="text" placeholder="Enter city name..." autocomplete="off" />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <!-- Weather Results Section -->
+
+    <section class="content">
+      <p id="status" class="status">Waiting.</p>
+
+      <div id="weatherCard" class="card">
+        <div class="top">
+          <div class="place">
+            <div id="placeName" class="name">—</div>
+            <div id="localTime" class="time">—</div>
+          </div>
+          <img id="weatherIcon" class="icon" alt="Weather icon" />
+        </div>
+
+        <div class="tempRow">
+          <div id="temp" class="temp">—</div>
+          <div id="condition" class="cond">—</div>
+        </div>
+
+        <div class="grid">
+          <div class="pill">
+            <div class="label">Feels like</div>
+            <div id="feelsLike" class="value">—</div>
+          </div>
+          <div class="pill">
+            <div class="label">Humidity</div>
+            <div id="humidity" class="value">—</div>
+          </div>
+          <div class="pill">
+            <div class="label">Wind</div>
+            <div id="wind" class="value">—</div>
+          </div>
+          <div class="pill">
+            <div class="label">Air Quality (PM2.5)</div>
+            <div id="pm25" class="value">—</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="beeCursor" class="bee-cursor">🐝</div>
+  <script src="app.js" defer></script>
+</body>
+</html>
